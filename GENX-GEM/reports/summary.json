@@ -1,0 +1,10 @@
+{
+  "repository": "GENX-GEM",
+  "manifests": 1,
+  "dependencies": 0,
+  "graph_nodes": 0,
+  "graph_edges": 0,
+  "errors": 0,
+  "osv": "not_installed",
+  "reports": "/data/data/com.termux/files/home/GenX/GENX-GEM/reports"
+}\n

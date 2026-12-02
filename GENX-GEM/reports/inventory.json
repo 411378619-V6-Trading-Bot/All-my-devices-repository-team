@@ -1,0 +1,12 @@
+{
+  "root": "/data/data/com.termux/files/home/GenX/GENX-GEM",
+  "manifests": [
+    {
+      "path": "pyproject.toml",
+      "ecosystem": "pypi",
+      "sha256": "395d55894ad1cea1ec6cb80c83d29a0bc2ef9c6e0980774ad62a8c9b519f84ab"
+    }
+  ],
+  "components": [],
+  "errors": []
+}\n
