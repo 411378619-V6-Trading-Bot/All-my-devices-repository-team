@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.env.d/
+.secrets/
+*.key
+*.pem
+*.secret
+*.token

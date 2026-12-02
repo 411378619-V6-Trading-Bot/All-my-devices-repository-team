@@ -1,0 +1,14 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:6473b5af-e9da-4497-844f-9383779b987a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-11T04:45:00.611730+00:00",
+    "component": {
+      "type": "application",
+      "name": "GENX-GEM"
+    }
+  },
+  "components": []
+}\n

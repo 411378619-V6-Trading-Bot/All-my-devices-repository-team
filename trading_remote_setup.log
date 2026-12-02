@@ -1,0 +1,7 @@
+[Sun Oct 25 19:56:32 +07 2026] Starting Termux trading-remote setup
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+E: Could not get lock /data/data/com.termux/files/usr/var/lib/apt/lists/lock - open (11: Try again)
+E: Unable to lock directory /data/data/com.termux/files/usr/var/lib/apt/lists/

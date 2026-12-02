@@ -1,0 +1,38 @@
+This is a revocation certificate for the OpenPGP key:
+
+pub   rsa4096 2026-12-01 [S]
+      A598472AF1D1AD72C8B4F694C0A634D55E054402
+uid          google cloud window vm 218Gb (antigravity python trading 218GB) <genxdbxfx3@gmail.com>
+
+A revocation certificate is a kind of "kill switch" to publicly
+declare that a key shall not anymore be used.  It is not possible
+to retract such a revocation certificate once it has been published.
+
+Use it to revoke this key in case of a compromise or loss of
+the secret key.  However, if the secret key is still accessible,
+it is better to generate a new revocation certificate and give
+a reason for the revocation.  For details see the description of
+of the gpg command "--generate-revocation" in the GnuPG manual.
+
+To avoid an accidental use of this file, a colon has been inserted
+before the 5 dashes below.  Remove this colon with a text editor
+before importing and publishing this revocation certificate.
+
+:-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: This is a revocation certificate
+
+iQJNBCABCAA3FiEEpZhHKvHRrXLItPaUwKY01V4FRAIFAmsPB9sWIwSlmEcq8dGt
+csi09pTApjTVXgVEAgIdAAAKCRDApjTVXgVEAlwAEACAYUfzw1fyzCqg0OopEHuH
+Ngqrqnk+r+t0ua+SrMe6608t4JZCBWKitbomXzmqYvfiwvHQbBHjXyn4rQ203imA
+q4/QJlELM4H000Wk3csodggDD4CCRvkDqHOdIEC/fK733mis/e8jf1g7VvghNq8X
+JWaURGe9VpJit5NbGy3h/EngXuHdsHbnyEMEp3U7NmgVCgOYj/2vbuUdfsMY2Zsa
+mypG5RkI5RRBDA0YSJXAhUBY2ynSeLiMUtlbr/PQNoWUb/aTJCAqqDWcy63KME1Y
+vOMHhaS4uk+INDrOm+JobxkMM0FYDTU10yjiE+Zof8SQV+CBhILgKISKhAKQYz2/
+0k8IC7yMfj9r1C0FheGBeMjJFrGCkKmTuEpcAGI2mVgPA9jiW1/SYO/cEj9SkTaA
+b6l4bzvtpPwhV2t+RDBgvSxMN+K8336xhtd1dG7W4q1RWoVO+JZA0vsV2vbIubQ1
+NgCwjfjRbo7mX8XPrWdIPrLf//wsRPowPdHcSiR48Cpkn8pEdTxaCCCpzkZ2kgtg
+hUlPAoORG3L+mpED7IyTNJzwScGWUN8L+5Kji838MgWwPVjCVDg01evecqm2dW9G
+26W457KkiwZqKjWI9/vWDlUU+xAFFMRnOKR/Lzo27oYH7SZSMb2aziV8jM6FMR+J
+2+C4znkxglLapkTKDz7h3g==
+=GulN
+-----END PGP PUBLIC KEY BLOCK-----

@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/genx_gem/__init__.py
+src/genx_gem/cli.py
+src/genx_gem.egg-info/PKG-INFO
+src/genx_gem.egg-info/SOURCES.txt
+src/genx_gem.egg-info/dependency_links.txt
+src/genx_gem.egg-info/entry_points.txt
+src/genx_gem.egg-info/requires.txt
+src/genx_gem.egg-info/top_level.txt

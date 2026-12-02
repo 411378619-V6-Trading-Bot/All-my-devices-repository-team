@@ -1,0 +1,2 @@
+[console_scripts]
+genx-gem = genx_gem.cli:main

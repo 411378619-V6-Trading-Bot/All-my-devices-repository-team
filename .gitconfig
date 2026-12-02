@@ -1,0 +1,13 @@
+[user]
+	name = GenXdbX 1M Team
+	email = Genxdbxfx3@gmail.com
+	signingkey = 2470F942B11722F7E2EB69D50EA6DABC7174179E
+[init]
+	defaultBranch = main
+[pull]
+	ff = only
+	rebase = false
+[core]
+	autocrlf = input
+[commit]
+	gpgsign = true

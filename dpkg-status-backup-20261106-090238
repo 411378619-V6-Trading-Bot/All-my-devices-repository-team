@@ -1,0 +1,1140 @@
+Package: apt
+Essential: yes
+Status: install ok installed
+Installed-Size: 3444
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.4.9-27
+Replaces: apt-transport-https, libapt-pkg
+Depends: coreutils, dpkg, findutils, gpgv, grep, libc++, libcurl, liblzma, sed, termux-licenses, zlib
+Recommends: game-repo, science-repo
+Suggests: gnupg, unstable-repo, x11-repo
+Conflicts: apt-transport-https, libapt-pkg
+Description: Front-end for the dpkg package manager
+Homepage: https://packages.debian.org/apt
+
+Package: bash
+Essential: yes
+Status: install ok installed
+Installed-Size: 3932
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 5.0.16
+Replaces: bash-dev
+Depends: libandroid-support, libiconv, ncurses, readline (>= 8.0), termux-tools
+Recommends: command-not-found
+Breaks: bash-dev
+Description: A sh-compatible shell that incorporates useful features from the Korn shell (ksh) and C shell (csh)
+Homepage: https://www.gnu.org/software/bash/
+
+Package: busybox
+Status: install ok installed
+Installed-Size: 932
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.31.1-6
+Conflicts: coreutils (<< 8.25-4)
+Description: Tiny versions of many common UNIX utilities into a single small executable
+Homepage: https://busybox.net/
+
+Package: bzip2
+Essential: yes
+Status: install ok installed
+Installed-Size: 128
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.0.8-5
+Depends: libbz2 (= 1.0.8-5)
+Description: Tools for working with bzip2 compression
+Homepage: http://www.bzip.org/
+
+Package: ca-certificates
+Status: install ok installed
+Installed-Size: 264
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: all
+Version: 20200101
+Description: Common CA certificates
+Homepage: https://curl.haxx.se/docs/caextract.html
+
+Package: clang
+Status: install ok installed
+Installed-Size: 186820
+Maintainer: @finagolfin
+Architecture: aarch64
+Version: 21.1.8-3
+Replaces: libllvm (<< 16.0.0), clangd
+Depends: libcompiler-rt, lld, llvm, ndk-sysroot, libllvm (= 21.1.8-3)
+Breaks: libllvm (<< 16.0.0), clangd
+Description: C language frontend for LLVM
+Homepage: https://clang.llvm.org/
+
+Package: command-not-found
+Status: install ok installed
+Installed-Size: 268
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.48
+Description: Suggest installation of packages in interactive shell sessions
+Homepage: https://github.com/termux/command-not-found
+
+Package: coreutils
+Essential: yes
+Status: install ok installed
+Installed-Size: 2396
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 8.32
+Replaces: chroot, busybox (<< 1.30.1-4)
+Depends: libandroid-support, libgmp, libiconv
+Breaks: chroot, busybox (<< 1.30.1-4)
+Description: Basic file, shell and text manipulation utilities from the GNU project
+Homepage: https://www.gnu.org/software/coreutils/
+
+Package: curl
+Essential: yes
+Status: install ok installed
+Installed-Size: 428
+Maintainer: @termux
+Architecture: aarch64
+Version: 8.23.0
+Depends: libcurl (= 8.23.0)
+Description: Command line tool for transferring data with URL syntax
+Homepage: https://curl.se/
+
+Package: dash
+Essential: yes
+Status: install ok installed
+Installed-Size: 172
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 0.5.10.2-2
+Description: Small POSIX-compliant implementation of /bin/sh
+Homepage: http://gondor.apana.org.au/~herbert/dash/
+
+Package: diffutils
+Essential: yes
+Status: install ok installed
+Installed-Size: 540
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 3.7-2
+Depends: libiconv
+Description: Programs (cmp, diff, diff3 and sdiff) related to finding differences between files
+Homepage: https://www.gnu.org/software/diffutils/
+
+Package: dos2unix
+Status: install ok installed
+Installed-Size: 332
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 7.4.1
+Depends: libandroid-support
+Description: Converts between DOS and Unix text files
+Homepage: https://waterlan.home.xs4all.nl/dos2unix.html
+
+Package: dpkg
+Essential: yes
+Status: install ok installed
+Installed-Size: 996
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.20.0-2
+Replaces: dpkg-dev
+Depends: bzip2, coreutils, diffutils, gzip, less, libbz2, liblzma, tar, xz-utils, zlib
+Breaks: dpkg-dev
+Description: Debian package management system
+Homepage: https://packages.debian.org/dpkg
+
+Package: ed
+Status: install ok installed
+Installed-Size: 172
+Maintainer: Oliver Schmidhauser @Neo-Oli
+Architecture: aarch64
+Version: 1.16
+Description: Classic UNIX line editor
+Homepage: https://www.gnu.org/software/ed/
+
+Package: findutils
+Essential: yes
+Status: install ok installed
+Installed-Size: 804
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 4.7.0
+Depends: libandroid-support
+Description: Utilities to find files meeting specified criteria and perform various actions on the files which are found
+Homepage: https://www.gnu.org/software/findutils/
+
+Package: game-repo
+Status: install ok installed
+Installed-Size: 80
+Maintainer: Henrik Grimler @Grimler91
+Architecture: all
+Version: 1.1
+Depends: termux-keyring
+Description: Package repository containing games for termux
+Homepage: https://github.com/termux/game-packages
+
+Package: gawk
+Essential: yes
+Status: install ok installed
+Installed-Size: 2868
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 5.0.1-4
+Replaces: gawk-dev
+Depends: libandroid-support, libgmp, libmpfr, readline
+Breaks: gawk-dev
+Description: Programming language designed for text processing
+Homepage: https://www.gnu.org/software/gawk/
+
+Package: gdbm
+Status: install ok installed
+Installed-Size: 584
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.26-1
+Replaces: gdbm-dev
+Depends: readline
+Breaks: gdbm-dev
+Description: Library of database functions that use extensible hashing
+Homepage: https://www.gnu.org.ua/software/gdbm/
+
+Package: git
+Status: install ok installed
+Installed-Size: 25076
+Maintainer: Joshua Kahn <tom@termux.dev>
+Architecture: aarch64
+Version: 2.56.0
+Depends: libcurl, libexpat, libiconv, less, openssl, pcre2, zlib
+Recommends: openssh
+Suggests: perl
+Description: Fast, scalable, distributed revision control system
+Homepage: https://git-scm.com/
+
+Package: glib
+Status: install ok installed
+Installed-Size: 20952
+Maintainer: @termux
+Architecture: aarch64
+Version: 2.90.1
+Replaces: glib-dev, glib-bin
+Depends: libandroid-support, libffi, libiconv, pcre2, resolv-conf, zlib, python
+Breaks: glib-dev, glib-bin
+Description: Library providing core building blocks for libraries and applications written in C
+Homepage: https://developer.gnome.org/glib/
+
+Package: gpgv
+Status: install ok installed
+Installed-Size: 368
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 2.2.19
+Depends: libbz2, libgcrypt, libgpg-error, zlib
+Description: GNU privacy guard - signature verification tool
+Homepage: https://www.gnupg.org/
+
+Package: grep
+Essential: yes
+Status: install ok installed
+Installed-Size: 364
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 3.4
+Depends: libandroid-support, pcre
+Description: Command which searches one or more input files for lines containing a match to a specified pattern
+Homepage: https://www.gnu.org/software/grep/
+
+Package: gzip
+Essential: yes
+Status: install ok installed
+Installed-Size: 316
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.10-2
+Description: Standard GNU file compression utilities
+Homepage: https://www.gnu.org/software/gzip/
+
+Package: inetutils
+Status: install ok installed
+Installed-Size: 1108
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.9.4-8
+Depends: readline
+Description: Collection of common network programs
+Homepage: https://www.gnu.org/software/inetutils/
+
+Package: jq
+Status: install ok installed
+Installed-Size: 524
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.8.2
+Replaces: jq-dev
+Depends: oniguruma
+Breaks: jq-dev
+Description: Command-line JSON processor
+Homepage: https://jqlang.org/
+
+Package: krb5
+Status: install ok installed
+Installed-Size: 3936
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.22.2
+Replaces: krb5-dev
+Depends: libandroid-support, libandroid-glob, libresolv-wrapper, readline, openssl, libdb
+Breaks: krb5-dev
+Conffiles:
+ /data/data/com.termux/files/usr/etc/krb5.conf c54eb0cc492068648215838179336664
+ /data/data/com.termux/files/usr/var/krb5kdc/kdc.conf d4a6559a9c7178219cb89a72665cd043
+Description: The Kerberos network authentication system
+Homepage: https://web.mit.edu/kerberos
+
+Package: ldns
+Status: install ok installed
+Installed-Size: 2880
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.9.2
+Replaces: ldns-dev
+Depends: openssl, resolv-conf
+Breaks: ldns-dev
+Description: Library for simplifying DNS programming and supporting recent and experimental RFCs
+Homepage: https://www.nlnetlabs.nl/projects/ldns/
+
+Package: less
+Essential: yes
+Status: install ok installed
+Installed-Size: 248
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 551-1
+Depends: ncurses
+Description: Terminal pager program used to view the contents of a text file one screen at a time
+Homepage: http://www.greenwoodsoftware.com/less/
+
+Package: libandroid-glob
+Status: install ok installed
+Installed-Size: 64
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 0.6
+Replaces: libandroid-glob-dev
+Breaks: libandroid-glob-dev
+Description: Shared library for the glob(3) system function
+Homepage: http://man7.org/linux/man-pages/man3/glob.3.html
+
+Package: libandroid-posix-semaphore
+Status: install ok installed
+Installed-Size: 52
+Maintainer: @termux
+Architecture: aarch64
+Version: 0.1-4
+Description: Shared library for the posix semaphore system function
+Homepage: https://man7.org/linux/man-pages/man7/sem_overview.7.html
+
+Package: libandroid-support
+Essential: yes
+Status: install ok installed
+Installed-Size: 68
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 25-2
+Pre-Depends: dpkg (>= 1.19.4-3)
+Description: Library extending the Android C library (Bionic) for additional multibyte, locale and math support
+Homepage: https://github.com/termux/libandroid-support
+
+Package: libbz2
+Essential: yes
+Status: install ok installed
+Installed-Size: 112
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.0.8-5
+Replaces: libbz2-dev
+Breaks: libbz2-dev
+Description: BZ2 format compression library
+Homepage: http://www.bzip.org/
+
+Package: libc++
+Essential: yes
+Status: install ok installed
+Installed-Size: 956
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 20
+Description: C++ Standard Library
+Homepage: https://libcxx.llvm.org/
+
+Package: libcompiler-rt
+Status: install ok installed
+Installed-Size: 34020
+Maintainer: @finagolfin
+Architecture: aarch64
+Version: 21.1.8-3
+Depends: libc++
+Conflicts: libllvm (<< 21.1.3), ndk-multilib (<< 23b-6)
+Description: Compiler runtime libraries for clang
+Homepage: https://clang.llvm.org/
+
+Package: libcrypt
+Status: install ok installed
+Installed-Size: 72
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 0.2-2
+Replaces: libcrypt-dev
+Depends: openssl
+Breaks: libcrypt-dev
+Description: A crypt(3) implementation
+Homepage: http://michael.dipperstein.com/crypt/
+
+Package: libcurl
+Essential: yes
+Status: install ok installed
+Installed-Size: 3556
+Maintainer: @termux
+Architecture: aarch64
+Version: 8.23.0
+Replaces: libcurl-dev
+Depends: libnghttp2, libnghttp3, libngtcp2, libssh2, openssl (>= 1:3.2.1-1), zlib
+Breaks: libcurl-dev
+Conflicts: apt (<< 1.4.8-8)
+Description: Easy-to-use client-side URL transfer library
+Homepage: https://curl.se/
+
+Package: libdb
+Status: install ok installed
+Installed-Size: 2296
+Maintainer: @termux
+Architecture: aarch64
+Version: 18.1.40-6
+Replaces: libdb-dev
+Depends: libc++
+Breaks: libdb-dev
+Description: The Berkeley DB embedded database system (library)
+Homepage: https://www.oracle.com/database/berkeley-db
+
+Package: libedit
+Status: install ok installed
+Installed-Size: 304
+Maintainer: @termux
+Architecture: aarch64
+Version: 20260512-3.1-0
+Replaces: libedit-dev
+Depends: ncurses
+Breaks: libedit-dev
+Description: Library providing line editing, history, and tokenization functions
+Homepage: https://thrysoee.dk/editline/
+
+Package: libevent
+Status: install ok installed
+Installed-Size: 1168
+Maintainer: @termux
+Architecture: aarch64
+Version: 2.1.13
+Replaces: libevent-dev
+Breaks: libevent-dev
+Description: Library that provides asynchronous event notification
+Homepage: https://libevent.org/
+
+Package: libexpat
+Status: install ok installed
+Installed-Size: 416
+Maintainer: @termux
+Architecture: aarch64
+Version: 2.9.0
+Replaces: libexpat-dev
+Breaks: libexpat-dev
+Description: XML parsing C library
+Homepage: https://libexpat.github.io/
+
+Package: libffi
+Status: install ok installed
+Installed-Size: 240
+Maintainer: @termux
+Architecture: aarch64
+Version: 3.8.0
+Replaces: libffi-dev
+Breaks: libffi-dev
+Description: Library providing a portable, high level programming interface to various calling conventions
+Homepage: https://sourceware.org/libffi/
+
+Package: libgcrypt
+Status: install ok installed
+Installed-Size: 1172
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.8.5-1
+Replaces: libgcrypt-dev
+Depends: libgpg-error
+Breaks: libgcrypt-dev
+Description: General purpose cryptographic library based on the code from GnuPG
+Homepage: https://www.gnu.org/software/libgcrypt/
+
+Package: libgmp
+Status: install ok installed
+Installed-Size: 1200
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 6.2.0
+Replaces: libgmp-dev
+Breaks: libgmp-dev
+Description: Library for arbitrary precision arithmetic
+Homepage: https://gmplib.org/
+
+Package: libgpg-error
+Status: install ok installed
+Installed-Size: 516
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.37
+Replaces: libgpg-error-dev
+Breaks: libgpg-error-dev
+Description: Small library that defines common error values for all GnuPG components
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+
+Package: libiconv
+Status: install ok installed
+Installed-Size: 1140
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.16-3
+Replaces: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Breaks: libandroid-support (<= 24), libiconv-dev, libandroid-support-dev
+Description: An implementation of iconv()
+Homepage: https://www.gnu.org/software/libiconv/
+
+Package: libidn2
+Status: install ok installed
+Installed-Size: 428
+Maintainer: @termux
+Architecture: aarch64
+Version: 2.3.8-1
+Replaces: libidn2-dev
+Depends: libandroid-support, libiconv, libunistring
+Breaks: libidn2-dev
+Description: Free software implementation of IDNA2008, Punycode and TR46
+Homepage: https://www.gnu.org/software/libidn/#libidn2
+
+Package: libllvm
+Status: install ok installed
+Installed-Size: 169564
+Maintainer: @finagolfin
+Architecture: aarch64
+Version: 21.1.8-3
+Replaces: gcc, libclang, libclang-dev, libllvm-dev
+Depends: libc++, libffi, libxml2, ncurses, zlib, zstd
+Breaks: libclang, libclang-dev, libllvm-dev
+Conflicts: gcc, clang (<< 3.9.1-3)
+Description: Modular compiler and toolchain technologies library
+Homepage: https://clang.llvm.org/
+
+Package: liblzma
+Essential: yes
+Status: install ok installed
+Installed-Size: 596
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 5.2.5-1
+Replaces: liblzma-dev
+Breaks: liblzma-dev
+Description: XZ-format compression library
+Homepage: https://tukaani.org/xz/
+
+Package: libmagic
+Status: install ok installed
+Installed-Size: 10776
+Maintainer: @termux
+Architecture: aarch64
+Version: 5.48-3
+Replaces: file (<< 5.48-2)
+Depends: zlib
+Breaks: file (<< 5.48-2)
+Description: File type identification library
+Homepage: https://darwinsys.com/file/
+
+Package: libmpfr
+Status: install ok installed
+Installed-Size: 904
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 4.0.2-2
+Replaces: libmpfr-dev
+Depends: libgmp
+Breaks: libmpfr-dev
+Description: C library for multiple-precision floating-point computations with correct rounding
+Homepage: https://www.mpfr.org/
+
+Package: libnghttp2
+Status: install ok installed
+Installed-Size: 432
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.40.0
+Replaces: libnghttp2-dev
+Breaks: libnghttp2-dev
+Description: nghttp HTTP 2.0 library
+Homepage: https://nghttp2.org/
+
+Package: libnghttp3
+Essential: yes
+Status: install ok installed
+Installed-Size: 344
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.18.0
+Description: HTTP/3 library written in C
+Homepage: https://nghttp2.org/nghttp3/
+
+Package: libngtcp2
+Status: install ok installed
+Installed-Size: 792
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.25.0
+Depends: openssl
+Description: Implementation of IETF QUIC protocol
+Homepage: https://github.com/ngtcp2/ngtcp2
+
+Package: libresolv-wrapper
+Status: install ok installed
+Installed-Size: 100
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.1.8
+Depends: resolv-conf
+Description: A wrapper for DNS name resolving or DNS faking
+Homepage: https://cwrap.org/resolv_wrapper.html
+
+Package: libsqlite
+Status: install ok installed
+Installed-Size: 3236
+Maintainer: @termux
+Architecture: aarch64
+Version: 3.54.1
+Replaces: libsqlite-dev
+Depends: zlib
+Breaks: libsqlite-dev
+Description: Library implementing a self-contained and transactional SQL database engine
+Homepage: https://www.sqlite.org
+
+Package: libssh2
+Status: install ok installed
+Installed-Size: 1152
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.11.1-2
+Replaces: libssh2-dev
+Depends: openssl, zlib
+Breaks: libssh2-dev
+Description: Client-side library implementing the SSH2 protocol
+Homepage: https://www.libssh2.org
+
+Package: libunistring
+Status: install ok installed
+Installed-Size: 3276
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.4.2
+Replaces: libunistring-dev
+Depends: libandroid-support, libiconv
+Breaks: libunistring-dev
+Description: Library providing functions for manipulating Unicode strings
+Homepage: https://www.gnu.org/software/libunistring/
+
+Package: libuuid
+Status: install ok installed
+Installed-Size: 84
+Maintainer: @termux
+Architecture: aarch64
+Version: 2.42.4
+Replaces: libuuid-dev
+Depends: libandroid-posix-semaphore
+Breaks: libuuid-dev
+Description: Library for handling universally unique identifiers
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+
+Package: libxml2
+Status: install ok installed
+Installed-Size: 1648
+Maintainer: @termux
+Architecture: aarch64
+Version: 2.15.4-1
+Replaces: libxml2-dev
+Depends: libandroid-glob, libiconv, zlib
+Breaks: libxml2-dev
+Description: Library for parsing XML documents
+Homepage: https://gitlab.gnome.org/GNOME/libxml2/-/wikis/home
+
+Package: lld
+Status: install ok installed
+Installed-Size: 20324
+Maintainer: @finagolfin
+Architecture: aarch64
+Version: 21.1.8-3
+Replaces: binutils-is-llvm
+Depends: libllvm (= 21.1.8-3)
+Breaks: binutils (<< 2.46.0-3), binutils-is-llvm
+Conflicts: binutils (<< 2.46.0-3), binutils-is-llvm
+Description: LLVM-based linker
+Homepage: https://clang.llvm.org/
+
+Package: llvm
+Status: install ok installed
+Installed-Size: 70576
+Maintainer: @finagolfin
+Architecture: aarch64
+Version: 21.1.8-3
+Replaces: binutils-is-llvm, libllvm (<< 11.0.0-1)
+Depends: libllvm (= 21.1.8-3)
+Breaks: binutils (<< 2.46.0-3), binutils-is-llvm, libllvm (<< 11.0.0-1)
+Conflicts: binutils (<< 2.46.0-3), binutils-is-llvm
+Description: LLVM modular compiler and toolchain executables
+Homepage: https://clang.llvm.org/
+
+Package: make
+Status: install ok installed
+Installed-Size: 944
+Maintainer: @termux
+Architecture: aarch64
+Version: 4.4.1-1
+Replaces: make-dev
+Breaks: make-dev
+Conflicts: make-guile
+Description: Tool to control the generation of non-source files from source files
+Homepage: https://www.gnu.org/software/make/
+
+Package: nano
+Status: install ok installed
+Installed-Size: 1040
+Maintainer: @termux
+Architecture: aarch64
+Version: 9.3
+Depends: libandroid-support, ncurses, libmagic
+Conffiles:
+ /data/data/com.termux/files/usr/etc/nanorc 31873bd283958a3f68c6f1b867e40db5
+Description: Small, free and friendly text editor
+Homepage: https://www.nano-editor.org/
+
+Package: ncurses
+Status: install ok installed
+Installed-Size: 1604
+Maintainer: @termux
+Architecture: aarch64
+Version: 6.6.20260307+really6.5.20250830
+Replaces: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Breaks: ncurses-dev, ncurses-utils (<< 6.1.20190511-4)
+Description: Library for text-based user interfaces in a terminal-independent manner
+Homepage: https://invisible-island.net/ncurses/
+
+Package: ncurses-ui-libs
+Status: install ok installed
+Installed-Size: 148
+Maintainer: @termux
+Architecture: aarch64
+Version: 6.6.20260307+really6.5.20250830
+Replaces: ncurses (<< 6.4)
+Depends: ncurses (= 6.6.20260307+really6.5.20250830)
+Breaks: ncurses (<< 6.4)
+Description: Libraries for terminal user interfaces based on ncurses
+Homepage: https://invisible-island.net/ncurses/
+
+Package: ndk-sysroot
+Status: install ok installed
+Installed-Size: 28436
+Maintainer: @termux
+Architecture: aarch64
+Version: 30
+Replaces: libutil-dev, libgcc, libandroid-support-dev, ndk-stl
+Conflicts: libutil-dev, libgcc, libandroid-support-dev
+Description: System header and library files from the Android NDK needed for compiling C programs
+Homepage: https://developer.android.com/tools/sdk/ndk/index.html
+
+Package: net-tools
+Status: install ok installed
+Installed-Size: 576
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.60.2017.02.21-3
+Description: Configuration tools for Linux networking
+Homepage: http://net-tools.sourceforge.net/
+
+Package: oniguruma
+Status: install ok installed
+Installed-Size: 692
+Maintainer: @termux
+Architecture: aarch64
+Version: 6.9.10-1
+Description: Regular expressions library
+Homepage: https://github.com/kkos/oniguruma
+
+Package: openssh
+Status: install ok installed
+Installed-Size: 6368
+Maintainer: Joshua Kahn <tom@termux.dev>
+Architecture: aarch64
+Version: 10.6p1-2
+Depends: krb5, ldns, libandroid-support, libedit, openssh-sftp-server, openssl, termux-auth, zlib
+Suggests: termux-services
+Conflicts: dropbear
+Conffiles:
+ /data/data/com.termux/files/usr/etc/ssh/ssh_config 278c041c7d0eccc704dfd4bce29b2053
+ /data/data/com.termux/files/usr/etc/ssh/sshd_config 714bb4671f996795c66f81c62ad1ec88
+Description: Secure shell for logging into a remote machine
+Homepage: https://www.openssh.com/
+
+Package: openssh-sftp-server
+Status: install ok installed
+Installed-Size: 188
+Maintainer: Joshua Kahn <tom@termux.dev>
+Architecture: aarch64
+Version: 10.6p1-2
+Replaces: openssh (<= 9.9p2-1)
+Depends: libandroid-support
+Breaks: openssh (<= 9.9p2-1)
+Description: OpenSSH SFTP server subsystem
+Homepage: https://www.openssh.com/
+
+Package: openssl
+Status: install ok installed
+Installed-Size: 8532
+Maintainer: @termux
+Architecture: aarch64
+Version: 1:3.6.5
+Replaces: openssl-tool (<< 1.1.1b-1), openssl-dev
+Depends: ca-certificates, zlib
+Breaks: openssl-tool (<< 1.1.1b-1), openssl-dev
+Conflicts: libcurl (<< 7.61.0-1)
+Conffiles:
+ /data/data/com.termux/files/usr/etc/tls/openssl.cnf bfdc30bd205b6ca2c15a46b17721c6f2
+Description: Library implementing the SSL and TLS protocols as well as general purpose cryptography functions
+Homepage: https://www.openssl.org/
+
+Package: patch
+Status: install ok installed
+Installed-Size: 252
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 2.7.6-3
+Description: GNU patch which applies diff files to create patched files
+Homepage: https://savannah.gnu.org/projects/patch/
+
+Package: pcre
+Status: install ok installed
+Installed-Size: 2696
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 8.44
+Replaces: pcre-dev
+Breaks: pcre-dev
+Description: Library implementing regular expression pattern matching using the same syntax and semantics as Perl 5
+Homepage: https://www.pcre.org
+
+Package: pcre2
+Status: install ok installed
+Installed-Size: 4432
+Maintainer: @termux
+Architecture: aarch64
+Version: 10.49
+Replaces: pcre2-dev
+Breaks: pcre2-dev
+Description: Perl 5 compatible regular expression library
+Homepage: https://pcre2project.github.io/pcre2/
+
+Package: pkg-config
+Status: install ok installed
+Installed-Size: 140
+Maintainer: @termux
+Architecture: aarch64
+Version: 0.29.2-3
+Depends: glib
+Description: Helper tool used when compiling applications and libraries
+Homepage: https://www.freedesktop.org/wiki/Software/pkg-config/
+
+Package: procps
+Essential: yes
+Status: install ok installed
+Installed-Size: 708
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 3.3.16
+Replaces: procps-dev
+Depends: ncurses
+Breaks: procps-dev
+Description: Utilities that give information about processes using the /proc filesystem
+Homepage: https://gitlab.com/procps-ng/procps
+
+Package: psmisc
+Essential: yes
+Status: install ok installed
+Installed-Size: 208
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 23.3-2
+Depends: ncurses
+Description: Some small useful utilities that use the proc filesystem
+Homepage: https://gitlab.com/psmisc/psmisc
+
+Package: python
+Status: install ok installed
+Installed-Size: 26324
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Architecture: aarch64
+Version: 3.14.8
+Replaces: python-dev
+Provides: python3
+Depends: gdbm, libandroid-posix-semaphore, libandroid-support, libbz2, libcrypt, libexpat, libffi, liblzma, libsqlite, ncurses, ncurses-ui-libs, openssl, readline, zlib, zstd
+Recommends: python-ensurepip-wheels, python-pip
+Suggests: python-tkinter
+Breaks: python2 (<= 2.7.15), python-dev
+Description: Python 3 programming language intended to enable clear programs
+Homepage: https://python.org/
+
+Package: python-ensurepip-wheels
+Status: install ok installed
+Installed-Size: 1816
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Architecture: all
+Version: 3.14.8
+Replaces: python (<< 3.11.1-3)
+Depends: python (= 3.14.8)
+Breaks: python (<< 3.11.1-3)
+Description: Wheels for Python ensurepip
+Homepage: https://python.org/
+
+Package: python-pip
+Status: install ok installed
+Installed-Size: 7168
+Maintainer: @termux
+Architecture: all
+Version: 26.2.2-2
+Depends: ca-certificates, python (>= 3.11.1-1)
+Recommends: clang, make, pkg-config
+Breaks: python (<< 3.11.1-1)
+Description: The PyPA recommended tool for installing Python packages
+Homepage: https://pip.pypa.io/
+
+Package: readline
+Status: install ok installed
+Installed-Size: 1080
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 8.0.4
+Replaces: readline-dev
+Depends: libandroid-support, ncurses
+Breaks: bash (<< 5.0), readline-dev
+Description: Library that allow users to edit command lines as they are typed in
+Homepage: https://tiswww.case.edu/php/chet/readline/rltop.html
+
+Package: resolv-conf
+Status: install ok installed
+Installed-Size: 48
+Maintainer: Termux members @termux
+Architecture: aarch64
+Version: 1.3
+Conffiles:
+ /data/data/com.termux/files/usr/etc/hosts 8c9de98194ae259b7c313047c3325c38
+ /data/data/com.termux/files/usr/etc/resolv.conf c7ea09d26e26605227076e0514a33038
+Description: Resolver configuration file
+Homepage: https://man7.org/linux/man-pages/man5/resolv.conf.5.html
+
+Package: science-repo
+Status: install ok installed
+Installed-Size: 80
+Maintainer: Henrik Grimler @Grimler91
+Architecture: all
+Version: 1.0
+Depends: termux-keyring
+Description: Package repository containing science software
+Homepage: https://github.com/termux/science-packages
+
+Package: sed
+Essential: yes
+Status: install ok installed
+Installed-Size: 388
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 4.8
+Description: GNU stream editor for filtering/transforming text
+Homepage: https://www.gnu.org/software/sed/
+
+Package: tar
+Essential: yes
+Status: install ok installed
+Installed-Size: 1156
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.32-5
+Depends: libandroid-glob, libiconv
+Description: GNU tar for manipulating tar archives
+Homepage: https://www.gnu.org/software/tar/
+
+Package: termux-am
+Status: install ok installed
+Installed-Size: 72
+Maintainer: Michal Bednarski @michalbednarski
+Architecture: all
+Version: 0.3
+Conflicts: termux-tools (<< 0.51)
+Description: Android Oreo-compatible am command reimplementation
+Homepage: https://github.com/termux/TermuxAm
+
+Package: termux-auth
+Status: install ok installed
+Installed-Size: 80
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.5.0-1
+Replaces: termux-auth-dev
+Depends: openssl
+Breaks: termux-auth-dev
+Description: Password authentication library and utility for Termux
+Homepage: https://github.com/termux/termux-auth
+
+Package: termux-exec
+Essential: yes
+Status: install ok installed
+Installed-Size: 56
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 0.5
+Description: An execve() wrapper to make /bin and /usr/bin shebangs work
+Homepage: https://github.com/termux/termux-exec
+
+Package: termux-keyring
+Status: install ok installed
+Installed-Size: 120
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: all
+Version: 1.2
+Description: GPG public keys for the official Termux repositories
+Homepage: https://github.com/termux
+
+Package: termux-licenses
+Essential: yes
+Status: install ok installed
+Installed-Size: 404
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: all
+Version: 1.0
+Description: Contains LICENSE files for common licenses
+Homepage: https://termux.com
+
+Package: termux-tools
+Essential: yes
+Status: install ok installed
+Installed-Size: 144
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: all
+Version: 0.74
+Depends: bzip2, coreutils, curl, dash, diffutils, findutils, gawk, grep, gzip, less, procps, psmisc, sed, tar, termux-am, termux-exec, xz-utils
+Recommends: ed, dos2unix, inetutils, net-tools, patch, unzip, util-linux
+Suggests: termux-api
+Conflicts: procps (<< 3.3.15-2)
+Description: Basic system tools for Termux
+Homepage: https://termux.com/
+
+Package: tmux
+Status: install ok installed
+Installed-Size: 1380
+Maintainer: Joshua Kahn <tom@termux.dev>
+Architecture: aarch64
+Version: 3.8
+Depends: ncurses, libevent, libandroid-support, libandroid-glob, utf8proc
+Conffiles:
+ /data/data/com.termux/files/usr/etc/tmux.conf 9a94852ac1c99922eb85a45e027be532
+ /data/data/com.termux/files/usr/etc/profile.d/tmux.sh eda7383677f25fe6c3370af6a6cc1748
+Description: Terminal multiplexer
+Homepage: https://tmux.github.io/
+
+Package: unzip
+Status: install ok installed
+Installed-Size: 332
+Maintainer: @termux
+Architecture: aarch64
+Version: 6.0-10
+Depends: libbz2
+Description: Tools for working with zip files
+Homepage: https://sourceforge.net/projects/infozip/
+
+Package: utf8proc
+Status: install ok installed
+Installed-Size: 448
+Maintainer: @termux
+Architecture: aarch64
+Version: 2.12.0
+Replaces: utf8proc-dev
+Breaks: utf8proc-dev
+Description: Library for processing UTF-8 Unicode data
+Homepage: https://github.com/JuliaLang/utf8proc
+
+Package: util-linux
+Status: install ok installed
+Installed-Size: 3488
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 2.35.1
+Replaces: util-linux-dev
+Depends: ncurses, libcrypt, zlib
+Breaks: util-linux-dev
+Description: Miscellaneous system utilities
+Homepage: https://en.wikipedia.org/wiki/Util-linux
+
+Package: wget
+Status: install ok installed
+Installed-Size: 792
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.25.0-1
+Depends: libandroid-support, libiconv, libidn2, libuuid, openssl, pcre2, zlib
+Description: Commandline tool for retrieving files using HTTP, HTTPS and FTP
+Homepage: https://www.gnu.org/software/wget/
+
+Package: xz-utils
+Essential: yes
+Status: install ok installed
+Installed-Size: 220
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 5.2.5-1
+Depends: liblzma (= 5.2.5-1)
+Description: XZ-format compression tools
+Homepage: https://tukaani.org/xz/
+
+Package: zip
+Status: install ok installed
+Installed-Size: 548
+Maintainer: @termux
+Architecture: aarch64
+Version: 3.0-7
+Depends: libandroid-support, libbz2
+Description: Tools for working with zip files
+Homepage: https://sourceforge.net/projects/infozip/
+
+Package: zlib
+Status: install ok installed
+Installed-Size: 252
+Maintainer: Fredrik Fornwall @fornwall
+Architecture: aarch64
+Version: 1.2.11-4
+Replaces: ndk-sysroot (<< 19b-3), zlib-dev
+Breaks: ndk-sysroot (<< 19b-3), zlib-dev
+Description: Compression library implementing the deflate compression method found in gzip and PKZIP
+Homepage: https://www.zlib.net/
+
+Package: zstd
+Status: install ok installed
+Installed-Size: 1308
+Maintainer: @termux
+Architecture: aarch64
+Version: 1.5.7-1
+Replaces: zstd-dev
+Depends: liblzma, zlib
+Breaks: zstd-dev
+Description: Zstandard compression
+Homepage: https://github.com/facebook/zstd
+
