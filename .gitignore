@@ -1,0 +1,15 @@
+.ssh/
+.gnupg/
+*.pem
+*.key
+*.env
+*.env.*
+*.log
+*.tar.gz
+*.zip
+node_modules/
+__pycache__/
+.venv/
+venv/
+storage/
+downloads/
